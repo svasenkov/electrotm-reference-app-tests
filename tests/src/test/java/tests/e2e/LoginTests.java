@@ -12,7 +12,7 @@ import org.junit.jupiter.api.Test;
 @Layer("e2e")
 @Epic("Authentication")
 @Feature("Login")
-@Issue("REF-20")
+@Issue("MUL-20")
 @DisplayName("Login")
 class LoginTests extends TestBase {
 
